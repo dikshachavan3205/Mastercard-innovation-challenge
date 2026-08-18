@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+faker
+fastapi
+uvicorn
+groq
+python-dotenv
