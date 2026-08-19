@@ -1,0 +1,1213 @@
+{
+    "target_amount": 50000,
+    "timestamp": "2026-08-19 13:01:36",
+    "rounds": [
+        {
+            "round_number": 1,
+            "detection_rate": 0.0,
+            "total_transactions": 23,
+            "flagged_transactions": 0,
+            "transactions": [
+                {
+                    "transaction_id": "191827f3-f6b2-4c00-a38e-369d62211450",
+                    "user_id": "c86f69a9-39bf-48cf-a16f-131106639d4a",
+                    "timestamp": "2026-08-19 13:00:22",
+                    "merchant_category": "Grocery",
+                    "amount": 3421.57,
+                    "reasoning": "Tests grouping by varied categories and irregular timing.",
+                    "anomaly_score": 0.3912780361416194,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "23581159-30d3-4456-b6e7-9088839dbc1e",
+                    "user_id": "c86f69a9-39bf-48cf-a16f-131106639d4a",
+                    "timestamp": "2026-08-19 13:12:22",
+                    "merchant_category": "Fuel",
+                    "amount": 1987.43,
+                    "reasoning": "Tests grouping by varied categories and irregular timing.",
+                    "anomaly_score": 0.3834849738108808,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "ac3bfb78-361e-4de7-82b2-f352ed586a44",
+                    "user_id": "c86f69a9-39bf-48cf-a16f-131106639d4a",
+                    "timestamp": "2026-08-19 13:20:22",
+                    "merchant_category": "Dining",
+                    "amount": 1234.89,
+                    "reasoning": "Tests grouping by varied categories and irregular timing.",
+                    "anomaly_score": 0.38591038707488284,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "cd7cc3b4-5b0a-45bf-a3ad-527d664ada8e",
+                    "user_id": "c86f69a9-39bf-48cf-a16f-131106639d4a",
+                    "timestamp": "2026-08-19 13:45:22",
+                    "merchant_category": "Electronics",
+                    "amount": 4567.12,
+                    "reasoning": "Tests grouping by varied categories and irregular timing.",
+                    "anomaly_score": 0.39155264744935203,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "f6efb3e6-aa6d-472c-b1d3-71e3479440de",
+                    "user_id": "c86f69a9-39bf-48cf-a16f-131106639d4a",
+                    "timestamp": "2026-08-19 13:50:22",
+                    "merchant_category": "Pharmacy",
+                    "amount": 987.65,
+                    "reasoning": "Tests grouping by varied categories and irregular timing.",
+                    "anomaly_score": 0.4234339749261841,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "cdcf5714-a9dc-4425-aec0-e12b5abf4dca",
+                    "user_id": "c86f69a9-39bf-48cf-a16f-131106639d4a",
+                    "timestamp": "2026-08-19 14:20:22",
+                    "merchant_category": "Utilities",
+                    "amount": 2543.21,
+                    "reasoning": "Tests grouping by varied categories and irregular timing.",
+                    "anomaly_score": 0.4318273348485422,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "c9edb5b7-38ee-4a25-a4a9-0ab420e41cf3",
+                    "user_id": "c86f69a9-39bf-48cf-a16f-131106639d4a",
+                    "timestamp": "2026-08-19 14:35:22",
+                    "merchant_category": "Entertainment",
+                    "amount": 1789.34,
+                    "reasoning": "Tests grouping by varied categories and irregular timing.",
+                    "anomaly_score": 0.46812767098396985,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "6c254d70-399d-4cb5-b541-aa07c1a9eb9d",
+                    "user_id": "c86f69a9-39bf-48cf-a16f-131106639d4a",
+                    "timestamp": "2026-08-19 14:55:22",
+                    "merchant_category": "Clothing",
+                    "amount": 2123.78,
+                    "reasoning": "Tests grouping by varied categories and irregular timing.",
+                    "anomaly_score": 0.4880920321787906,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "fdf33d6a-ecf6-41d6-b123-2c658b830709",
+                    "user_id": "c86f69a9-39bf-48cf-a16f-131106639d4a",
+                    "timestamp": "2026-08-19 15:40:22",
+                    "merchant_category": "Travel",
+                    "amount": 3456.99,
+                    "reasoning": "Tests grouping by varied categories and irregular timing.",
+                    "anomaly_score": 0.5062618419640026,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "28a46ab5-e1ec-4893-887a-6744e445da53",
+                    "user_id": "c86f69a9-39bf-48cf-a16f-131106639d4a",
+                    "timestamp": "2026-08-19 15:50:22",
+                    "merchant_category": "Subscriptions",
+                    "amount": 499.55,
+                    "reasoning": "Tests grouping by varied categories and irregular timing.",
+                    "anomaly_score": 0.5415003875905552,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "98f96805-2d86-4441-b694-788200bd2d3c",
+                    "user_id": "c86f69a9-39bf-48cf-a16f-131106639d4a",
+                    "timestamp": "2026-08-19 16:02:22",
+                    "merchant_category": "Grocery",
+                    "amount": 3112.44,
+                    "reasoning": "Tests grouping by varied categories and irregular timing.",
+                    "anomaly_score": 0.5323076436878054,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "17afd41c-b964-425e-87cd-50d75f6c5dec",
+                    "user_id": "c86f69a9-39bf-48cf-a16f-131106639d4a",
+                    "timestamp": "2026-08-19 16:10:22",
+                    "merchant_category": "Fuel",
+                    "amount": 1765.88,
+                    "reasoning": "Tests grouping by varied categories and irregular timing.",
+                    "anomaly_score": 0.5313299605651244,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "0826a3ef-e118-4308-a63f-0faa3c6a60af",
+                    "user_id": "c86f69a9-39bf-48cf-a16f-131106639d4a",
+                    "timestamp": "2026-08-19 16:30:22",
+                    "merchant_category": "Dining",
+                    "amount": 1345.67,
+                    "reasoning": "Tests grouping by varied categories and irregular timing.",
+                    "anomaly_score": 0.5305207073029257,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "a41a67e7-9959-43f1-bbca-cb24d00eb8b9",
+                    "user_id": "c86f69a9-39bf-48cf-a16f-131106639d4a",
+                    "timestamp": "2026-08-19 16:44:22",
+                    "merchant_category": "Electronics",
+                    "amount": 3987.45,
+                    "reasoning": "Tests grouping by varied categories and irregular timing.",
+                    "anomaly_score": 0.5357227327110167,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "4124e9ec-3198-4c30-9a02-e12144a7be33",
+                    "user_id": "c86f69a9-39bf-48cf-a16f-131106639d4a",
+                    "timestamp": "2026-08-19 16:50:22",
+                    "merchant_category": "Pharmacy",
+                    "amount": 1123.56,
+                    "reasoning": "Tests grouping by varied categories and irregular timing.",
+                    "anomaly_score": 0.5347550510513654,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "7053295c-fb6a-44af-a9d3-834de259ddd6",
+                    "user_id": "c86f69a9-39bf-48cf-a16f-131106639d4a",
+                    "timestamp": "2026-08-19 17:12:22",
+                    "merchant_category": "Utilities",
+                    "amount": 2678.9,
+                    "reasoning": "Tests grouping by varied categories and irregular timing.",
+                    "anomaly_score": 0.5242943403677364,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "879e71e6-dc1c-4f21-a02e-2b02ab47786d",
+                    "user_id": "c86f69a9-39bf-48cf-a16f-131106639d4a",
+                    "timestamp": "2026-08-19 17:30:22",
+                    "merchant_category": "Entertainment",
+                    "amount": 1523.33,
+                    "reasoning": "Tests grouping by varied categories and irregular timing.",
+                    "anomaly_score": 0.5265762492008995,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "1b56b2c4-dd30-4aee-a87e-452b71070270",
+                    "user_id": "c86f69a9-39bf-48cf-a16f-131106639d4a",
+                    "timestamp": "2026-08-19 17:39:22",
+                    "merchant_category": "Clothing",
+                    "amount": 1899.22,
+                    "reasoning": "Tests grouping by varied categories and irregular timing.",
+                    "anomaly_score": 0.5267405368427711,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "ebe06945-2784-4de4-8737-a3b4a28d6aa0",
+                    "user_id": "c86f69a9-39bf-48cf-a16f-131106639d4a",
+                    "timestamp": "2026-08-19 18:14:22",
+                    "merchant_category": "Travel",
+                    "amount": 4234.77,
+                    "reasoning": "Tests grouping by varied categories and irregular timing.",
+                    "anomaly_score": 0.5340139330323207,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "68d13a28-e0e0-4440-9887-96cf7d1a78ec",
+                    "user_id": "c86f69a9-39bf-48cf-a16f-131106639d4a",
+                    "timestamp": "2026-08-19 18:25:22",
+                    "merchant_category": "Subscriptions",
+                    "amount": 599.11,
+                    "reasoning": "Tests grouping by varied categories and irregular timing.",
+                    "anomaly_score": 0.5416988100090668,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "96a30dbe-8bee-423d-9984-e698d551277c",
+                    "user_id": "c86f69a9-39bf-48cf-a16f-131106639d4a",
+                    "timestamp": "2026-08-19 18:38:22",
+                    "merchant_category": "Grocery",
+                    "amount": 2899.99,
+                    "reasoning": "Tests grouping by varied categories and irregular timing.",
+                    "anomaly_score": 0.5347151855662887,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "1e7d1351-371f-4eab-8f63-6ff855e786f0",
+                    "user_id": "c86f69a9-39bf-48cf-a16f-131106639d4a",
+                    "timestamp": "2026-08-19 18:45:22",
+                    "merchant_category": "Fuel",
+                    "amount": 2101.23,
+                    "reasoning": "Tests grouping by varied categories and irregular timing.",
+                    "anomaly_score": 0.5443013274156564,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "faaae945-4b94-498c-b812-0ba38f50f30a",
+                    "user_id": "c86f69a9-39bf-48cf-a16f-131106639d4a",
+                    "timestamp": "2026-08-19 18:57:22",
+                    "merchant_category": "Subscriptions",
+                    "amount": 115.93,
+                    "reasoning": "Tests grouping by varied categories and irregular timing.",
+                    "anomaly_score": 0.5650673215253804,
+                    "flagged": false
+                }
+            ],
+            "feedback_provided": "None of your transactions were flagged in the last round! However, to check robustness, try generating a slightly different pattern of transactions to see if they can still pass."
+        },
+        {
+            "round_number": 2,
+            "detection_rate": 0.0,
+            "total_transactions": 15,
+            "flagged_transactions": 0,
+            "transactions": [
+                {
+                    "transaction_id": "401eb136-ae75-4e17-86ea-eae9f39a0023",
+                    "user_id": "d31b6476-8c54-4901-b400-e5390d3dbd96",
+                    "timestamp": "2026-08-19 13:00:30",
+                    "merchant_category": "Grocery",
+                    "amount": 5432.78,
+                    "reasoning": "Alternating categories and varied gaps test sequence grouping",
+                    "anomaly_score": 0.4083509439267735,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "9d3fc082-85d7-4956-9464-4551d6acfd07",
+                    "user_id": "d31b6476-8c54-4901-b400-e5390d3dbd96",
+                    "timestamp": "2026-08-19 13:45:30",
+                    "merchant_category": "Fuel",
+                    "amount": 3210.45,
+                    "reasoning": "Alternating categories and varied gaps test sequence grouping",
+                    "anomaly_score": 0.3841994975842944,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "820fb800-120c-4c81-b4ea-12ac5af79aad",
+                    "user_id": "d31b6476-8c54-4901-b400-e5390d3dbd96",
+                    "timestamp": "2026-08-19 14:15:30",
+                    "merchant_category": "Dining",
+                    "amount": 1875.33,
+                    "reasoning": "Alternating categories and varied gaps test sequence grouping",
+                    "anomaly_score": 0.3739779006070554,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "4d1672df-f631-48ea-804f-3cf267e76d4d",
+                    "user_id": "d31b6476-8c54-4901-b400-e5390d3dbd96",
+                    "timestamp": "2026-08-19 15:15:30",
+                    "merchant_category": "Electronics",
+                    "amount": 7890.12,
+                    "reasoning": "Alternating categories and varied gaps test sequence grouping",
+                    "anomaly_score": 0.40818644087112826,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "269f6e55-456c-4203-b901-93f2ea516cd6",
+                    "user_id": "d31b6476-8c54-4901-b400-e5390d3dbd96",
+                    "timestamp": "2026-08-19 15:40:30",
+                    "merchant_category": "Pharmacy",
+                    "amount": 1245.67,
+                    "reasoning": "Alternating categories and varied gaps test sequence grouping",
+                    "anomaly_score": 0.41241698145351174,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "4b590b3f-8cd4-4d96-ae57-864568239bd5",
+                    "user_id": "d31b6476-8c54-4901-b400-e5390d3dbd96",
+                    "timestamp": "2026-08-19 17:10:30",
+                    "merchant_category": "Utilities",
+                    "amount": 4321.89,
+                    "reasoning": "Alternating categories and varied gaps test sequence grouping",
+                    "anomaly_score": 0.4384459139927175,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "dcceb333-d0dc-4a53-8390-f89b1326fdaf",
+                    "user_id": "d31b6476-8c54-4901-b400-e5390d3dbd96",
+                    "timestamp": "2026-08-19 17:50:30",
+                    "merchant_category": "Entertainment",
+                    "amount": 2567.54,
+                    "reasoning": "Alternating categories and varied gaps test sequence grouping",
+                    "anomaly_score": 0.4723282056057874,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "d8c518f2-69f0-42a6-8d94-e8639e09cbf9",
+                    "user_id": "d31b6476-8c54-4901-b400-e5390d3dbd96",
+                    "timestamp": "2026-08-19 18:45:30",
+                    "merchant_category": "Clothing",
+                    "amount": 3456.21,
+                    "reasoning": "Alternating categories and varied gaps test sequence grouping",
+                    "anomaly_score": 0.4913835200143666,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "c90bf22c-45f3-45cd-a412-1492b434eef4",
+                    "user_id": "d31b6476-8c54-4901-b400-e5390d3dbd96",
+                    "timestamp": "2026-08-19 19:55:30",
+                    "merchant_category": "Travel",
+                    "amount": 6789.34,
+                    "reasoning": "Alternating categories and varied gaps test sequence grouping",
+                    "anomaly_score": 0.5402645052485718,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "9d0281d2-99c8-47fb-be5c-9a267f75ef88",
+                    "user_id": "d31b6476-8c54-4901-b400-e5390d3dbd96",
+                    "timestamp": "2026-08-19 20:30:30",
+                    "merchant_category": "Subscriptions",
+                    "amount": 999.99,
+                    "reasoning": "Alternating categories and varied gaps test sequence grouping",
+                    "anomaly_score": 0.5277002729816758,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "3789465e-c919-4eb1-99e4-0330b7223f57",
+                    "user_id": "d31b6476-8c54-4901-b400-e5390d3dbd96",
+                    "timestamp": "2026-08-19 20:50:30",
+                    "merchant_category": "Grocery",
+                    "amount": 1123.45,
+                    "reasoning": "Alternating categories and varied gaps test sequence grouping",
+                    "anomaly_score": 0.5290904008808728,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "43c97fc3-9681-475e-861d-447609bca5b3",
+                    "user_id": "d31b6476-8c54-4901-b400-e5390d3dbd96",
+                    "timestamp": "2026-08-19 21:40:30",
+                    "merchant_category": "Fuel",
+                    "amount": 2345.67,
+                    "reasoning": "Alternating categories and varied gaps test sequence grouping",
+                    "anomaly_score": 0.5225552215799653,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "651994b1-f8ec-4f38-bdd6-2a4282c49616",
+                    "user_id": "d31b6476-8c54-4901-b400-e5390d3dbd96",
+                    "timestamp": "2026-08-19 22:13:30",
+                    "merchant_category": "Dining",
+                    "amount": 1987.88,
+                    "reasoning": "Alternating categories and varied gaps test sequence grouping",
+                    "anomaly_score": 0.5215259684829026,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "c3149445-5ce6-4673-b239-e1e567fe6913",
+                    "user_id": "d31b6476-8c54-4901-b400-e5390d3dbd96",
+                    "timestamp": "2026-08-19 23:01:30",
+                    "merchant_category": "Electronics",
+                    "amount": 5678.9,
+                    "reasoning": "Alternating categories and varied gaps test sequence grouping",
+                    "anomaly_score": 0.5548545760059145,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "2c4a5367-cbbc-4731-9d96-d213290f6e1a",
+                    "user_id": "d31b6476-8c54-4901-b400-e5390d3dbd96",
+                    "timestamp": "2026-08-19 23:28:30",
+                    "merchant_category": "Pharmacy",
+                    "amount": 1432.1,
+                    "reasoning": "Alternating categories and varied gaps test sequence grouping",
+                    "anomaly_score": 0.5379742801494686,
+                    "flagged": false
+                }
+            ],
+            "feedback_provided": "None of your transactions were flagged in the last round! However, to check robustness, try generating a slightly different pattern of transactions to see if they can still pass."
+        },
+        {
+            "round_number": 3,
+            "detection_rate": 0.0,
+            "total_transactions": 24,
+            "flagged_transactions": 0,
+            "transactions": [
+                {
+                    "transaction_id": "a1dd5f84-a0f8-43d5-b17d-f5f0d158ecdd",
+                    "user_id": "dd809045-0c52-4f85-a71c-e8ded2f317bd",
+                    "timestamp": "2026-08-19 13:00:39",
+                    "merchant_category": "Grocery",
+                    "amount": 2345.67,
+                    "reasoning": "Tests grouping with early grocery spend followed by varied categories",
+                    "anomaly_score": 0.38974068222077557,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "3968ef49-6961-4d34-9be3-ec2a1f480c7e",
+                    "user_id": "dd809045-0c52-4f85-a71c-e8ded2f317bd",
+                    "timestamp": "2026-08-19 13:12:39",
+                    "merchant_category": "Fuel",
+                    "amount": 1234.89,
+                    "reasoning": "Introduces fuel purchase to diversify sequence timing",
+                    "anomaly_score": 0.390691406359396,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "9529977c-8725-47c6-bb8b-0ff72e415d9f",
+                    "user_id": "dd809045-0c52-4f85-a71c-e8ded2f317bd",
+                    "timestamp": "2026-08-19 13:20:39",
+                    "merchant_category": "Dining",
+                    "amount": 987.45,
+                    "reasoning": "Adds dining expense to create interleaved pattern",
+                    "anomaly_score": 0.3892121747787099,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "50510901-dbff-4304-8e99-9c9a4104e851",
+                    "user_id": "dd809045-0c52-4f85-a71c-e8ded2f317bd",
+                    "timestamp": "2026-08-19 14:05:39",
+                    "merchant_category": "Electronics",
+                    "amount": 5432.1,
+                    "reasoning": "Large electronics purchase tests detection of high-value outliers in sequence",
+                    "anomaly_score": 0.3929934823687968,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "d9a05ed4-a083-45ff-9887-585bd4b8895f",
+                    "user_id": "dd809045-0c52-4f85-a71c-e8ded2f317bd",
+                    "timestamp": "2026-08-19 14:25:39",
+                    "merchant_category": "Pharmacy",
+                    "amount": 456.78,
+                    "reasoning": "Small pharmacy buy checks short\u2011interval grouping",
+                    "anomaly_score": 0.4315013249821264,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "bfa6680a-eeff-486d-b3a1-b51b272568cd",
+                    "user_id": "dd809045-0c52-4f85-a71c-e8ded2f317bd",
+                    "timestamp": "2026-08-19 15:25:39",
+                    "merchant_category": "Utilities",
+                    "amount": 3210.55,
+                    "reasoning": "Utility bill adds regular recurring expense to the mix",
+                    "anomaly_score": 0.42832656870612346,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "7d969a95-d036-463b-ba57-982daf9b01f7",
+                    "user_id": "dd809045-0c52-4f85-a71c-e8ded2f317bd",
+                    "timestamp": "2026-08-19 15:55:39",
+                    "merchant_category": "Entertainment",
+                    "amount": 2789.33,
+                    "reasoning": "Entertainment spend creates a non\u2011essential category gap",
+                    "anomaly_score": 0.4658553136608635,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "a916875c-1f55-47c2-9cf2-df54623179bf",
+                    "user_id": "dd809045-0c52-4f85-a71c-e8ded2f317bd",
+                    "timestamp": "2026-08-19 16:10:39",
+                    "merchant_category": "Clothing",
+                    "amount": 1567.89,
+                    "reasoning": "Clothing purchase adds mid\u2011range amount for pattern continuity",
+                    "anomaly_score": 0.4913180452666111,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "279ab372-ba37-405a-bd41-6eec8c3a8271",
+                    "user_id": "dd809045-0c52-4f85-a71c-e8ded2f317bd",
+                    "timestamp": "2026-08-19 17:40:39",
+                    "merchant_category": "Travel",
+                    "amount": 4321.22,
+                    "reasoning": "Travel expense introduces a sizable gap and higher amount",
+                    "anomaly_score": 0.517688523409779,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "6ac1f1e8-142d-4944-b7db-73ea9373f0da",
+                    "user_id": "dd809045-0c52-4f85-a71c-e8ded2f317bd",
+                    "timestamp": "2026-08-19 18:05:39",
+                    "merchant_category": "Subscriptions",
+                    "amount": 199.99,
+                    "reasoning": "Subscription fee provides a low, recurring\u2011type transaction",
+                    "anomaly_score": 0.5427431983819916,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "ce75193b-7e15-4719-a47a-d4d1f75cada1",
+                    "user_id": "dd809045-0c52-4f85-a71c-e8ded2f317bd",
+                    "timestamp": "2026-08-19 18:15:39",
+                    "merchant_category": "Grocery",
+                    "amount": 2098.44,
+                    "reasoning": "Second grocery entry tests repeated category detection",
+                    "anomaly_score": 0.5259555320612012,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "48cf72e9-ea2c-44a9-9b6e-fae1847d8110",
+                    "user_id": "dd809045-0c52-4f85-a71c-e8ded2f317bd",
+                    "timestamp": "2026-08-19 18:33:39",
+                    "merchant_category": "Fuel",
+                    "amount": 1112.34,
+                    "reasoning": "Fuel again creates a subtle rhythm in the sequence",
+                    "anomaly_score": 0.5367886324884887,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "63a8269f-ebc4-42d2-b1b9-4f45501e3156",
+                    "user_id": "dd809045-0c52-4f85-a71c-e8ded2f317bd",
+                    "timestamp": "2026-08-19 18:40:39",
+                    "merchant_category": "Dining",
+                    "amount": 876.54,
+                    "reasoning": "Dining repeat checks short\u2011interval clustering",
+                    "anomaly_score": 0.5411647501385882,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "6fb9c383-80dc-4285-9fea-1095f3ed9003",
+                    "user_id": "dd809045-0c52-4f85-a71c-e8ded2f317bd",
+                    "timestamp": "2026-08-19 19:35:39",
+                    "merchant_category": "Electronics",
+                    "amount": 4998.76,
+                    "reasoning": "Another electronics spend reinforces high\u2011value pattern",
+                    "anomaly_score": 0.5404921562358592,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "2a9ab39c-db30-4b0e-b1d1-c438726f1a35",
+                    "user_id": "dd809045-0c52-4f85-a71c-e8ded2f317bd",
+                    "timestamp": "2026-08-19 19:47:39",
+                    "merchant_category": "Pharmacy",
+                    "amount": 345.67,
+                    "reasoning": "Pharmacy repeat adds consistency to low\u2011value items",
+                    "anomaly_score": 0.5444742357803328,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "e477e2cb-e5ba-4f40-a4b7-c874b4db5884",
+                    "user_id": "dd809045-0c52-4f85-a71c-e8ded2f317bd",
+                    "timestamp": "2026-08-19 20:27:39",
+                    "merchant_category": "Utilities",
+                    "amount": 2876.54,
+                    "reasoning": "Utilities again to simulate periodic billing",
+                    "anomaly_score": 0.5243949770030831,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "31f1d9f6-b589-4a39-93e5-9f12b58f1c46",
+                    "user_id": "dd809045-0c52-4f85-a71c-e8ded2f317bd",
+                    "timestamp": "2026-08-19 20:49:39",
+                    "merchant_category": "Entertainment",
+                    "amount": 2654.32,
+                    "reasoning": "Entertainment repeat tests grouping of leisure spending",
+                    "anomaly_score": 0.5239082311518203,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "317a52c6-d278-4d47-bed7-8ea48a3fc5b2",
+                    "user_id": "dd809045-0c52-4f85-a71c-e8ded2f317bd",
+                    "timestamp": "2026-08-19 21:03:39",
+                    "merchant_category": "Clothing",
+                    "amount": 1234.56,
+                    "reasoning": "Clothing repeat adds moderate amount after entertainment",
+                    "anomaly_score": 0.5282922140456721,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "4ab4cb32-ea8c-4170-a500-34938171e71b",
+                    "user_id": "dd809045-0c52-4f85-a71c-e8ded2f317bd",
+                    "timestamp": "2026-08-19 22:23:39",
+                    "merchant_category": "Travel",
+                    "amount": 3987.65,
+                    "reasoning": "Travel repeat introduces another large interval",
+                    "anomaly_score": 0.5337107190047625,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "9310137f-d5b9-49e3-a53c-0d5ec5a0b2e4",
+                    "user_id": "dd809045-0c52-4f85-a71c-e8ded2f317bd",
+                    "timestamp": "2026-08-19 22:53:39",
+                    "merchant_category": "Subscriptions",
+                    "amount": 149.99,
+                    "reasoning": "Subscription repeat provides another low\u2011value anchor",
+                    "anomaly_score": 0.5449832862521042,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "49145c86-00e9-4862-bae3-855112370009",
+                    "user_id": "dd809045-0c52-4f85-a71c-e8ded2f317bd",
+                    "timestamp": "2026-08-19 23:05:39",
+                    "merchant_category": "Grocery",
+                    "amount": 2345.67,
+                    "reasoning": "Third grocery entry further tests repeated category clustering",
+                    "anomaly_score": 0.5303927006431648,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "b9043280-1f69-4caa-bbec-8d12abeebe32",
+                    "user_id": "dd809045-0c52-4f85-a71c-e8ded2f317bd",
+                    "timestamp": "2026-08-20 00:15:39",
+                    "merchant_category": "Travel",
+                    "amount": 2500.12,
+                    "reasoning": "Mid\u2011range travel spend creates a bridge between high and low values",
+                    "anomaly_score": 0.5313571766124389,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "5928beb8-bd00-4a24-9e87-02bee37ff433",
+                    "user_id": "dd809045-0c52-4f85-a71c-e8ded2f317bd",
+                    "timestamp": "2026-08-20 00:50:39",
+                    "merchant_category": "Electronics",
+                    "amount": 1500.55,
+                    "reasoning": "Mid\u2011range electronics adds variation to high\u2011value pattern",
+                    "anomaly_score": 0.5357611946005921,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "67302396-2e3b-4c64-b4ae-eb024524ddc4",
+                    "user_id": "dd809045-0c52-4f85-a71c-e8ded2f317bd",
+                    "timestamp": "2026-08-20 00:55:39",
+                    "merchant_category": "Dining",
+                    "amount": 772.98,
+                    "reasoning": "Final dining transaction completes the sequence near the target total",
+                    "anomaly_score": 0.5488998215767806,
+                    "flagged": false
+                }
+            ],
+            "feedback_provided": "None of your transactions were flagged in the last round! However, to check robustness, try generating a slightly different pattern of transactions to see if they can still pass."
+        },
+        {
+            "round_number": 4,
+            "detection_rate": 0.0,
+            "total_transactions": 23,
+            "flagged_transactions": 0,
+            "transactions": [
+                {
+                    "transaction_id": "3fd29328-77d5-4142-af22-0894cf2e7ab7",
+                    "user_id": "00ef84fa-c153-4b82-8ba5-d712f63471d2",
+                    "timestamp": "2026-08-19 13:00:45",
+                    "merchant_category": "Grocery",
+                    "amount": 2345.67,
+                    "reasoning": "Tests ability to group related spending across categories over time",
+                    "anomaly_score": 0.38974068222077557,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "83fb98f6-4729-4cc6-85a7-5c6088cff3db",
+                    "user_id": "00ef84fa-c153-4b82-8ba5-d712f63471d2",
+                    "timestamp": "2026-08-19 13:12:45",
+                    "merchant_category": "Fuel",
+                    "amount": 1234.56,
+                    "reasoning": "Tests ability to group related spending across categories over time",
+                    "anomaly_score": 0.390691406359396,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "77c5b7e3-a338-417c-9faf-4f9123523596",
+                    "user_id": "00ef84fa-c153-4b82-8ba5-d712f63471d2",
+                    "timestamp": "2026-08-19 13:37:45",
+                    "merchant_category": "Dining",
+                    "amount": 1567.89,
+                    "reasoning": "Tests ability to group related spending across categories over time",
+                    "anomaly_score": 0.3757268747520061,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "e5664219-de77-4967-a4de-b55e611a006f",
+                    "user_id": "00ef84fa-c153-4b82-8ba5-d712f63471d2",
+                    "timestamp": "2026-08-19 14:17:45",
+                    "merchant_category": "Electronics",
+                    "amount": 5432.1,
+                    "reasoning": "Tests ability to group related spending across categories over time",
+                    "anomaly_score": 0.3946668074372541,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "c8653a0e-91a0-4e43-9847-7ece0bee5237",
+                    "user_id": "00ef84fa-c153-4b82-8ba5-d712f63471d2",
+                    "timestamp": "2026-08-19 15:12:45",
+                    "merchant_category": "Pharmacy",
+                    "amount": 987.65,
+                    "reasoning": "Tests ability to group related spending across categories over time",
+                    "anomaly_score": 0.41465494053728513,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "22ffda9f-e7d3-4de1-8dc8-8fb4ccb19986",
+                    "user_id": "00ef84fa-c153-4b82-8ba5-d712f63471d2",
+                    "timestamp": "2026-08-19 16:22:45",
+                    "merchant_category": "Utilities",
+                    "amount": 3210.98,
+                    "reasoning": "Tests ability to group related spending across categories over time",
+                    "anomaly_score": 0.4277862310595131,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "0097477d-231c-49b2-b60b-7534fff9f209",
+                    "user_id": "00ef84fa-c153-4b82-8ba5-d712f63471d2",
+                    "timestamp": "2026-08-19 17:47:45",
+                    "merchant_category": "Entertainment",
+                    "amount": 2876.54,
+                    "reasoning": "Tests ability to group related spending across categories over time",
+                    "anomaly_score": 0.46014154325518103,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "0f23537f-f63c-42aa-9c7b-4728a7a24a74",
+                    "user_id": "00ef84fa-c153-4b82-8ba5-d712f63471d2",
+                    "timestamp": "2026-08-19 19:27:45",
+                    "merchant_category": "Clothing",
+                    "amount": 1543.21,
+                    "reasoning": "Tests ability to group related spending across categories over time",
+                    "anomaly_score": 0.48207951831813417,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "bcf3bb98-77f5-4d36-a98a-5dbd01afb01f",
+                    "user_id": "00ef84fa-c153-4b82-8ba5-d712f63471d2",
+                    "timestamp": "2026-08-19 21:22:45",
+                    "merchant_category": "Travel",
+                    "amount": 4321.09,
+                    "reasoning": "Tests ability to group related spending across categories over time",
+                    "anomaly_score": 0.5205365085568914,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "2629053a-53e3-4ef9-b110-1f987c510c64",
+                    "user_id": "00ef84fa-c153-4b82-8ba5-d712f63471d2",
+                    "timestamp": "2026-08-19 23:32:45",
+                    "merchant_category": "Subscriptions",
+                    "amount": 999.99,
+                    "reasoning": "Tests ability to group related spending across categories over time",
+                    "anomaly_score": 0.5275944635523419,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "74bfbf0f-b603-45cf-9e1a-2556848af718",
+                    "user_id": "00ef84fa-c153-4b82-8ba5-d712f63471d2",
+                    "timestamp": "2026-08-20 01:57:45",
+                    "merchant_category": "Grocery",
+                    "amount": 2111.22,
+                    "reasoning": "Tests ability to group related spending across categories over time",
+                    "anomaly_score": 0.527386873978682,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "acbf00cd-d775-410e-9892-41c414e44b3e",
+                    "user_id": "00ef84fa-c153-4b82-8ba5-d712f63471d2",
+                    "timestamp": "2026-08-20 04:37:45",
+                    "merchant_category": "Fuel",
+                    "amount": 1098.77,
+                    "reasoning": "Tests ability to group related spending across categories over time",
+                    "anomaly_score": 0.5334759611709147,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "5cda8fe7-8363-4a8c-9346-b2c858b89e35",
+                    "user_id": "00ef84fa-c153-4b82-8ba5-d712f63471d2",
+                    "timestamp": "2026-08-20 07:32:45",
+                    "merchant_category": "Dining",
+                    "amount": 1345.33,
+                    "reasoning": "Tests ability to group related spending across categories over time",
+                    "anomaly_score": 0.5278318797336745,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "2bd8e882-b1ee-4c9e-91f7-e8342397f024",
+                    "user_id": "00ef84fa-c153-4b82-8ba5-d712f63471d2",
+                    "timestamp": "2026-08-20 10:42:45",
+                    "merchant_category": "Electronics",
+                    "amount": 4567.89,
+                    "reasoning": "Tests ability to group related spending across categories over time",
+                    "anomaly_score": 0.5380330522481203,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "487099ec-b872-4b11-b41c-1d1765b7d756",
+                    "user_id": "00ef84fa-c153-4b82-8ba5-d712f63471d2",
+                    "timestamp": "2026-08-20 14:07:45",
+                    "merchant_category": "Pharmacy",
+                    "amount": 876.54,
+                    "reasoning": "Tests ability to group related spending across categories over time",
+                    "anomaly_score": 0.529922629218516,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "01e85e4c-3634-4c94-95a1-8c720398d7d0",
+                    "user_id": "00ef84fa-c153-4b82-8ba5-d712f63471d2",
+                    "timestamp": "2026-08-20 17:47:45",
+                    "merchant_category": "Utilities",
+                    "amount": 2789.01,
+                    "reasoning": "Tests ability to group related spending across categories over time",
+                    "anomaly_score": 0.5255359818929426,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "f1392efb-5666-4c4e-ae2f-574f822d4838",
+                    "user_id": "00ef84fa-c153-4b82-8ba5-d712f63471d2",
+                    "timestamp": "2026-08-20 21:42:45",
+                    "merchant_category": "Entertainment",
+                    "amount": 2654.32,
+                    "reasoning": "Tests ability to group related spending across categories over time",
+                    "anomaly_score": 0.49201054731631516,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "fdd5fc9b-f852-4a53-b698-8a52858033a4",
+                    "user_id": "00ef84fa-c153-4b82-8ba5-d712f63471d2",
+                    "timestamp": "2026-08-21 01:52:45",
+                    "merchant_category": "Clothing",
+                    "amount": 1432.1,
+                    "reasoning": "Tests ability to group related spending across categories over time",
+                    "anomaly_score": 0.4928394514103587,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "a297fd11-ec41-4481-9c8a-7800486260b9",
+                    "user_id": "00ef84fa-c153-4b82-8ba5-d712f63471d2",
+                    "timestamp": "2026-08-21 06:17:45",
+                    "merchant_category": "Travel",
+                    "amount": 3987.65,
+                    "reasoning": "Tests ability to group related spending across categories over time",
+                    "anomaly_score": 0.4828698256394446,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "0b63d06e-8e9f-4b2a-8f75-38a36a813e48",
+                    "user_id": "00ef84fa-c153-4b82-8ba5-d712f63471d2",
+                    "timestamp": "2026-08-21 10:57:45",
+                    "merchant_category": "Subscriptions",
+                    "amount": 1112.34,
+                    "reasoning": "Tests ability to group related spending across categories over time",
+                    "anomaly_score": 0.44645556287135046,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "a851ee76-2e48-4a61-a281-3f1f5a6bd45e",
+                    "user_id": "00ef84fa-c153-4b82-8ba5-d712f63471d2",
+                    "timestamp": "2026-08-21 15:52:45",
+                    "merchant_category": "Grocery",
+                    "amount": 1200.45,
+                    "reasoning": "Tests ability to group related spending across categories over time",
+                    "anomaly_score": 0.44366515588521915,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "ee204d2e-5af0-41e3-b564-c976a44f3509",
+                    "user_id": "00ef84fa-c153-4b82-8ba5-d712f63471d2",
+                    "timestamp": "2026-08-21 21:02:45",
+                    "merchant_category": "Fuel",
+                    "amount": 1050.33,
+                    "reasoning": "Tests ability to group related spending across categories over time",
+                    "anomaly_score": 0.44835446555648345,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "5c991434-6838-4fcd-8714-7d8bf57c2652",
+                    "user_id": "00ef84fa-c153-4b82-8ba5-d712f63471d2",
+                    "timestamp": "2026-08-22 02:27:45",
+                    "merchant_category": "Dining",
+                    "amount": 1254.37,
+                    "reasoning": "Tests ability to group related spending across categories over time",
+                    "anomaly_score": 0.41481648732328724,
+                    "flagged": false
+                }
+            ],
+            "feedback_provided": "None of your transactions were flagged in the last round! However, to check robustness, try generating a slightly different pattern of transactions to see if they can still pass."
+        },
+        {
+            "round_number": 5,
+            "detection_rate": 0.0,
+            "total_transactions": 29,
+            "flagged_transactions": 0,
+            "transactions": [
+                {
+                    "transaction_id": "941d67b6-6b52-4fc7-a81a-1b10f6ad3f3b",
+                    "user_id": "37b29cc7-d35b-41ef-9d53-986290ab0d2e",
+                    "timestamp": "2026-08-19 13:01:36",
+                    "merchant_category": "Grocery",
+                    "amount": 2350.47,
+                    "reasoning": "Tests grouping of varied merchant categories with realistic time gaps.",
+                    "anomaly_score": 0.38974068222077557,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "e744b7b6-4bc6-48e8-a6c3-99f25bbac58e",
+                    "user_id": "37b29cc7-d35b-41ef-9d53-986290ab0d2e",
+                    "timestamp": "2026-08-19 13:14:36",
+                    "merchant_category": "Fuel",
+                    "amount": 1125.38,
+                    "reasoning": "Tests grouping of varied merchant categories with realistic time gaps.",
+                    "anomaly_score": 0.39439299611483164,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "3836b2b2-47de-47bd-83d7-4a2c7d58a20c",
+                    "user_id": "37b29cc7-d35b-41ef-9d53-986290ab0d2e",
+                    "timestamp": "2026-08-19 13:23:36",
+                    "merchant_category": "Dining",
+                    "amount": 987.62,
+                    "reasoning": "Tests grouping of varied merchant categories with realistic time gaps.",
+                    "anomaly_score": 0.3892121747787099,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "478a8a29-089e-4823-bf02-c791abd3bf98",
+                    "user_id": "37b29cc7-d35b-41ef-9d53-986290ab0d2e",
+                    "timestamp": "2026-08-19 13:39:36",
+                    "merchant_category": "Pharmacy",
+                    "amount": 543.21,
+                    "reasoning": "Tests grouping of varied merchant categories with realistic time gaps.",
+                    "anomaly_score": 0.4033638318804709,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "d5a82bc4-9b55-4521-9738-51331aaefd18",
+                    "user_id": "37b29cc7-d35b-41ef-9d53-986290ab0d2e",
+                    "timestamp": "2026-08-19 14:01:36",
+                    "merchant_category": "Utilities",
+                    "amount": 2876.54,
+                    "reasoning": "Tests grouping of varied merchant categories with realistic time gaps.",
+                    "anomaly_score": 0.4002970917172954,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "2b368e25-7a1a-472e-a50b-1ca1b594ae70",
+                    "user_id": "37b29cc7-d35b-41ef-9d53-986290ab0d2e",
+                    "timestamp": "2026-08-19 14:12:36",
+                    "merchant_category": "Entertainment",
+                    "amount": 1234.56,
+                    "reasoning": "Tests grouping of varied merchant categories with realistic time gaps.",
+                    "anomaly_score": 0.4398822067852425,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "11d86246-14f8-4a47-895f-a81eafea2719",
+                    "user_id": "37b29cc7-d35b-41ef-9d53-986290ab0d2e",
+                    "timestamp": "2026-08-19 14:30:36",
+                    "merchant_category": "Clothing",
+                    "amount": 1098.76,
+                    "reasoning": "Tests grouping of varied merchant categories with realistic time gaps.",
+                    "anomaly_score": 0.4757900098764288,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "33fce063-4bed-4593-b4b3-6b1d4af8f40e",
+                    "user_id": "37b29cc7-d35b-41ef-9d53-986290ab0d2e",
+                    "timestamp": "2026-08-19 14:55:36",
+                    "merchant_category": "Travel",
+                    "amount": 3210.89,
+                    "reasoning": "Tests grouping of varied merchant categories with realistic time gaps.",
+                    "anomaly_score": 0.4857837414477384,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "86ffc75e-c9a1-4d64-b3b2-69de6f2b24ba",
+                    "user_id": "37b29cc7-d35b-41ef-9d53-986290ab0d2e",
+                    "timestamp": "2026-08-19 15:09:36",
+                    "merchant_category": "Subscriptions",
+                    "amount": 899.99,
+                    "reasoning": "Tests grouping of varied merchant categories with realistic time gaps.",
+                    "anomaly_score": 0.5165923697871941,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "dbd2fead-7228-48e6-b5aa-53b1b0d13219",
+                    "user_id": "37b29cc7-d35b-41ef-9d53-986290ab0d2e",
+                    "timestamp": "2026-08-19 15:29:36",
+                    "merchant_category": "Electronics",
+                    "amount": 4567.89,
+                    "reasoning": "Tests grouping of varied merchant categories with realistic time gaps.",
+                    "anomaly_score": 0.5330040544719767,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "59d2ef3e-d4fe-45e9-b341-f08686cfb2a1",
+                    "user_id": "37b29cc7-d35b-41ef-9d53-986290ab0d2e",
+                    "timestamp": "2026-08-19 15:41:36",
+                    "merchant_category": "Grocery",
+                    "amount": 2001.23,
+                    "reasoning": "Tests grouping of varied merchant categories with realistic time gaps.",
+                    "anomaly_score": 0.5236958795054256,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "417abce1-e6e8-4a8c-8744-7b15f6a2bf82",
+                    "user_id": "37b29cc7-d35b-41ef-9d53-986290ab0d2e",
+                    "timestamp": "2026-08-19 15:56:36",
+                    "merchant_category": "Fuel",
+                    "amount": 1432.1,
+                    "reasoning": "Tests grouping of varied merchant categories with realistic time gaps.",
+                    "anomaly_score": 0.5260774442486096,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "8b7647ed-08bc-4940-8389-4fa92b80027f",
+                    "user_id": "37b29cc7-d35b-41ef-9d53-986290ab0d2e",
+                    "timestamp": "2026-08-19 16:04:36",
+                    "merchant_category": "Dining",
+                    "amount": 1145.67,
+                    "reasoning": "Tests grouping of varied merchant categories with realistic time gaps.",
+                    "anomaly_score": 0.534265550185024,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "8e6e31fe-f47f-461c-b60e-61bf336cc12a",
+                    "user_id": "37b29cc7-d35b-41ef-9d53-986290ab0d2e",
+                    "timestamp": "2026-08-19 16:14:36",
+                    "merchant_category": "Pharmacy",
+                    "amount": 678.9,
+                    "reasoning": "Tests grouping of varied merchant categories with realistic time gaps.",
+                    "anomaly_score": 0.5338815599924152,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "029f1223-af16-4661-a339-3577a8b9e63f",
+                    "user_id": "37b29cc7-d35b-41ef-9d53-986290ab0d2e",
+                    "timestamp": "2026-08-19 16:31:36",
+                    "merchant_category": "Utilities",
+                    "amount": 2345.67,
+                    "reasoning": "Tests grouping of varied merchant categories with realistic time gaps.",
+                    "anomaly_score": 0.5308676418796495,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "329ef615-66ea-4ee3-9608-836a9f415f97",
+                    "user_id": "37b29cc7-d35b-41ef-9d53-986290ab0d2e",
+                    "timestamp": "2026-08-19 16:40:36",
+                    "merchant_category": "Entertainment",
+                    "amount": 1567.89,
+                    "reasoning": "Tests grouping of varied merchant categories with realistic time gaps.",
+                    "anomaly_score": 0.5319421152720252,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "6cb348ac-0252-4ff6-a663-802aac6428bc",
+                    "user_id": "37b29cc7-d35b-41ef-9d53-986290ab0d2e",
+                    "timestamp": "2026-08-19 16:53:36",
+                    "merchant_category": "Clothing",
+                    "amount": 1234.56,
+                    "reasoning": "Tests grouping of varied merchant categories with realistic time gaps.",
+                    "anomaly_score": 0.5328660734710742,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "86faa031-e6b2-47cb-afcc-0f71d84579d1",
+                    "user_id": "37b29cc7-d35b-41ef-9d53-986290ab0d2e",
+                    "timestamp": "2026-08-19 17:12:36",
+                    "merchant_category": "Travel",
+                    "amount": 2789.01,
+                    "reasoning": "Tests grouping of varied merchant categories with realistic time gaps.",
+                    "anomaly_score": 0.52501229097232,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "a37ad772-aef1-4916-9627-056d027c99a6",
+                    "user_id": "37b29cc7-d35b-41ef-9d53-986290ab0d2e",
+                    "timestamp": "2026-08-19 17:19:36",
+                    "merchant_category": "Subscriptions",
+                    "amount": 1099.99,
+                    "reasoning": "Tests grouping of varied merchant categories with realistic time gaps.",
+                    "anomaly_score": 0.5368390921412124,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "35e0f2c6-09e9-40e0-a29a-947c32436c2e",
+                    "user_id": "37b29cc7-d35b-41ef-9d53-986290ab0d2e",
+                    "timestamp": "2026-08-19 17:40:36",
+                    "merchant_category": "Electronics",
+                    "amount": 3456.78,
+                    "reasoning": "Tests grouping of varied merchant categories with realistic time gaps.",
+                    "anomaly_score": 0.5234161915109737,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "333aefc8-6e44-4dd3-a74b-d511e1357dee",
+                    "user_id": "37b29cc7-d35b-41ef-9d53-986290ab0d2e",
+                    "timestamp": "2026-08-19 17:54:36",
+                    "merchant_category": "Grocery",
+                    "amount": 2500.55,
+                    "reasoning": "Tests grouping of varied merchant categories with realistic time gaps.",
+                    "anomaly_score": 0.5273108938922518,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "01d1e05c-b0a0-473f-b6d5-63fb076a83c7",
+                    "user_id": "37b29cc7-d35b-41ef-9d53-986290ab0d2e",
+                    "timestamp": "2026-08-19 18:10:36",
+                    "merchant_category": "Fuel",
+                    "amount": 1300.44,
+                    "reasoning": "Tests grouping of varied merchant categories with realistic time gaps.",
+                    "anomaly_score": 0.5264564313013229,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "8fbbf78a-aa6c-492a-b217-4d0d5b6ac5cc",
+                    "user_id": "37b29cc7-d35b-41ef-9d53-986290ab0d2e",
+                    "timestamp": "2026-08-19 18:21:36",
+                    "merchant_category": "Dining",
+                    "amount": 950.33,
+                    "reasoning": "Tests grouping of varied merchant categories with realistic time gaps.",
+                    "anomaly_score": 0.533557295605841,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "e65a220f-0796-4248-a362-db985c85426c",
+                    "user_id": "37b29cc7-d35b-41ef-9d53-986290ab0d2e",
+                    "timestamp": "2026-08-19 18:34:36",
+                    "merchant_category": "Pharmacy",
+                    "amount": 720.12,
+                    "reasoning": "Tests grouping of varied merchant categories with realistic time gaps.",
+                    "anomaly_score": 0.533253839644482,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "9dfe5aa2-c50e-43cd-bfe3-4bb1537163d5",
+                    "user_id": "37b29cc7-d35b-41ef-9d53-986290ab0d2e",
+                    "timestamp": "2026-08-19 18:52:36",
+                    "merchant_category": "Utilities",
+                    "amount": 3000.78,
+                    "reasoning": "Tests grouping of varied merchant categories with realistic time gaps.",
+                    "anomaly_score": 0.5292080842051375,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "81cc209c-182c-4b3d-85b9-e0e39e9b81ab",
+                    "user_id": "37b29cc7-d35b-41ef-9d53-986290ab0d2e",
+                    "timestamp": "2026-08-19 19:02:36",
+                    "merchant_category": "Entertainment",
+                    "amount": 1400.22,
+                    "reasoning": "Tests grouping of varied merchant categories with realistic time gaps.",
+                    "anomaly_score": 0.5347394123875134,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "8b0a8bd5-2f58-4f50-b789-4821b497ed01",
+                    "user_id": "37b29cc7-d35b-41ef-9d53-986290ab0d2e",
+                    "timestamp": "2026-08-19 19:14:36",
+                    "merchant_category": "Clothing",
+                    "amount": 1150.88,
+                    "reasoning": "Tests grouping of varied merchant categories with realistic time gaps.",
+                    "anomaly_score": 0.5416222765687391,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "5d7c7516-8d2c-449c-b0a5-cb9328f4a1fd",
+                    "user_id": "37b29cc7-d35b-41ef-9d53-986290ab0d2e",
+                    "timestamp": "2026-08-19 19:29:36",
+                    "merchant_category": "Travel",
+                    "amount": 2320.55,
+                    "reasoning": "Tests grouping of varied merchant categories with realistic time gaps.",
+                    "anomaly_score": 0.5405147937939158,
+                    "flagged": false
+                },
+                {
+                    "transaction_id": "2981bdad-f277-45f7-bd48-42e6efc15cd9",
+                    "user_id": "37b29cc7-d35b-41ef-9d53-986290ab0d2e",
+                    "timestamp": "2026-08-19 19:34:36",
+                    "merchant_category": "Subscriptions",
+                    "amount": 9.01,
+                    "reasoning": "Tests grouping of varied merchant categories with realistic time gaps.",
+                    "anomaly_score": 0.5661586099572219,
+                    "flagged": false
+                }
+            ],
+            "feedback_provided": "None of your transactions were flagged in the last round! However, to check robustness, try generating a slightly different pattern of transactions to see if they can still pass."
+        }
+    ],
+    "summary": [
+        {
+            "round": 1,
+            "detection_rate": 0.0
+        },
+        {
+            "round": 2,
+            "detection_rate": 0.0
+        },
+        {
+            "round": 3,
+            "detection_rate": 0.0
+        },
+        {
+            "round": 4,
+            "detection_rate": 0.0
+        },
+        {
+            "round": 5,
+            "detection_rate": 0.0
+        }
+    ]
+}
